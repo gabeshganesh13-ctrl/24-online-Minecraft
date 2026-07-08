@@ -3,7 +3,7 @@
   "bot-account": {
     "username": "SoloCloudHosting",
     "password": "",
-    "type": "offline"
+    "type": "online"
   },
   "server": {
     "ip": "shadow____7777.aternos.me",
@@ -41,18 +41,18 @@
     "auto-reconnect-delay": 2000,
     "max-reconnect-delay": 120000
   },
-  "movement": {
+  "stand": {
     "enabled": true,
     "circle-walk": {
       "enabled": true,
       "radius": 4,
       "speed": 3000
     },
-    "look-around": {
+    "look front": {
       "enabled": true,
       "interval": 5000
     },
-    "random-jump": {
+    "standing": {
       "enabled": true,
       "interval": 10000
     }
